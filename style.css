@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* background-color: blue; */
+  
+}
+
+body{
+  background-color: aquamarine;
+}
+
+table {
+  margin: auto;
+  width: 5px;
+  /* border: 1px solid black; */
+  margin-top: 160px;
+  background-color: blueviolet;
+  border-collapse: collapse;
+}
+
+
+
+table,tr#remove-boader {
+  background-color: aquamarine;
+  border: none;
+  text-align: left;
+  padding-right: 50px;
+  padding: 100px;
+  /* background-color: white; */
+  color: rgb(116, 116, 231);
+ 
+}
+
+th{
+  padding: 10px;
+}
+
+tr,
+td {
+  padding: 10px;
+  width: 10px;
+  margin: 10px;
+  /* background-color: blueviolet; */
+  border: 1px solid black; 
+  /* border-collapse: collapse; */
+  text-align: left;
+  padding-right: 50px;
+}
+
+
+
+#remove-boader{
+   border: none;
+}
+
+td {
+  width: 10px;
+}
+
+td.no-border {
+  border: none;
+}
+
+#Google-line {
+  background-color: rgb(81, 57, 57);
+  color: white;
+}
+
+#Amazon-line {
+  background-color: rgb(81, 57, 57);
+  color: white;
+}
+
+#codePen {
+  background-color: rgb(81, 57, 57);
+  color: white;
+}
+
+#Twitter-line {
+  background-color: rgb(35, 24, 24);
+  color: white;
+}
+
+#linkedin-line {
+  background-color: rgb(35, 24, 24);
+  color: white;
+}
+
+#git-line {
+  background-color: rgb(35, 24, 24);
+  color: white;
+}
+
+#Google-line:hover,
+#Amazon-line:hover,
+#codePen:hover {
+  background-color: bisque;
+  color: black;
+  transition: 0.5s;
+}
+
+#Twitter-line:hover,
+#linkedin-line:hover,
+#git-line:hover {
+  background-color: rgb(255, 140, 0);
+  color: black;
+  /* transition: 0.5s; */
+}
+
+.transition-col:hover{
+  transform:scale(1.1);
+  background-color:azure;
+  transition: 0.5s;
+}
